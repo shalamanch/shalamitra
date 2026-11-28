@@ -558,7 +558,7 @@ const baseAlloc={kirana:1327,fruit:812,pisai:65,gas:291}; const baseTotal=2495.0
 function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
 function item(name,qty,unit,rate,amount){return {name,qty,unit,rate,amount}}
 function calculate(){
- const p=n('primary'),u=n('upper'),f=n('fruitDays'),w=n('wheat');
+ const p=n('primary'),u=n('upper'),f=n('fruitDays'),w=n('wheat'),wu=n('wheatUpper');
  const pr=n('primaryRate'),ur=n('upperRate');
  const totalBudget=(p*pr)+(u*ur);
  const scale=baseTotal?totalBudget/baseTotal:0;
@@ -631,7 +631,14 @@ function calculate(){
  const uShare=totalBudget>0?(u*ur)/totalBudget:0;
  function makeLevel(level,share,tag){
    const html=forms.map(([title,firm,arr,totalLabel],formIndex)=>{
-     const split=arr.map(x=>({...x,qty:x.qty*share,amount:x.amount*share}));
+     const split=arr.map(x=>{
+       // Pisai quantity is taken directly from each level's entered wheat quantity.
+       if(formIndex===2 && x.key==='pisai'){
+         const qty=tag==='primary'?w:wu;
+         return {...x,qty,amount:qty*x.rate};
+       }
+       return {...x,qty:x.qty*share,amount:x.amount*share};
+     });
      const tot=split.reduce((a,x)=>a+x.amount,0);
      return `<div class="bill-form form-tone-${formIndex+1}"><div class="bill-head"><div><h3>${title}</h3><div class="muted">Firm: ${esc($(firm).value||'—')}</div></div></div><table><thead><tr><th>क्र.</th><th>सामग्री</th><th>मात्रा (इकाई)</th><th>दर ₹</th><th>राशि ₹</th></tr></thead><tbody>${split.map((x,i)=>`<tr><td>${i+1}</td><td>${x.name}</td><td>${(Math.round(x.qty*100)/100).toFixed(2)} ${x.unit}</td><td>${money(x.rate)}</td><td>${money(x.amount)}</td></tr>`).join('')}</tbody></table><div class="bill-total-line"><span>${totalLabel}</span><strong>${money(tot)}</strong></div><div class="bill-actions no-print"><button class="btn secondary" type="button" onclick="printSingleBill('${tag}',${formIndex})">🖨️ Print</button></div></div>`;
    }).join('');
