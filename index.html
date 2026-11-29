@@ -72,7 +72,7 @@ footer{text-align:center;padding:28px 10px;color:#777;font-size:12px}
 @media(max-width:720px){.grid,.soon-grid{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.wrap{padding:9px}.top h1{font-size:23px}.card{border-radius:15px}.bill-head{align-items:flex-start}table{font-size:11px}}
 @media print{.top,.nav,.no-print,#home,#pdf,#image,#soon,footer{display:none!important}.wrap{max-width:none;padding:0}.page{display:none!important}.page.active{display:block!important}.card{box-shadow:none;border:1px solid #ddd}.bill-form{break-inside:avoid}}
 
-.bill-total-line{margin-top:8px;padding:9px 10px;text-align:right;background:#f1edff;border:1px solid #d8cdf7;border-radius:9px;font-size:15px;font-weight:800;color:#38216f}.bill-total-line strong{font-size:18px}.level-bill{border:2px solid #d8dff0;border-radius:14px;padding:10px;margin:14px 0;background:#fff}.level-heading{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:10px;background:linear-gradient(90deg,#e9edff,#f5edff);color:#243b79}.level-heading h3{margin:0;font-size:16px}.level-heading strong{font-size:20px}.level-grand{margin-top:10px;text-align:right;padding:12px;border-radius:10px;background:#eaf7ee;color:#176534;font-size:18px;font-weight:900}
+.budget-adjustment td{background:#fff8e8;color:#7a4b00}.budget-adjustment small{font-size:10px}.bill-total-line{margin-top:8px;padding:9px 10px;text-align:right;background:#f1edff;border:1px solid #d8cdf7;border-radius:9px;font-size:15px;font-weight:800;color:#38216f}.bill-total-line strong{font-size:18px}.level-bill{border:2px solid #d8dff0;border-radius:14px;padding:10px;margin:14px 0;background:#fff}.level-heading{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:10px;background:linear-gradient(90deg,#e9edff,#f5edff);color:#243b79}.level-heading h3{margin:0;font-size:16px}.level-heading strong{font-size:20px}.level-grand{margin-top:10px;text-align:right;padding:12px;border-radius:10px;background:#eaf7ee;color:#176534;font-size:18px;font-weight:900}
 
 /* Rev 5: professional screen presentation with clear table grid lines; calculation code untouched */
 .card{border:1px solid #e2e8f0;box-shadow:0 5px 18px rgba(30,41,59,.055);border-radius:16px}
@@ -453,35 +453,36 @@ body{background:linear-gradient(180deg,#f0edff 0%,#f7f8ff 52%,#eeebff 100%)}
   </div>
 </section>
 <section class="page" id="mdm">
-<div class="card hero"><h2>🍲 MDM Bill Generator</h2><div class="muted">Beneficiary और निर्धारित budget allocation के आधार पर flexible bill calculation.</div></div>
+<div class="card hero"><h2>🍲 MDM Bill Generator</h2><div class="muted">अनुमानित बजट परीक्षण | वास्तविक खरीद बिल नहीं</div><div class="notice" style="margin-top:10px"><b>महत्वपूर्ण:</b> यह टेस्ट फाइल बजट-आधारित अनुमान दिखाती है। इसे वास्तविक खरीद/भुगतान बिल के रूप में जारी न करें। वास्तविक बिल में खरीदी गई वास्तविक मात्रा और दर भरें।</div></div>
 <div class="card">
 <div class="section-title"><h2>🏫 School / Bill Details</h2></div>
 <div class="grid2">
-<div class="field"><label>School Name</label><input id="schoolName" placeholder="School Name"/></div><div class="field"><label>UDISE Code</label><input id="udise" placeholder="UDISE Code"/></div>
-<div class="field"><label>Block</label><input id="block" placeholder="Block"/></div><div class="field"><label>District</label><input id="district" placeholder="District"/></div>
-<div class="field"><label>Month</label><input id="month" type="month"/></div><div class="field"><label>Bill Date</label><input id="billDate" type="date"/></div>
-<div class="field"><label>Kirana Firm / फर्म</label><input id="kiranaFirm" placeholder="Kirana Firm Name"/></div><div class="field"><label>Fruit &amp; Vegetable Firm / फर्म</label><input id="fruitFirm" placeholder="Fruit &amp; Vegetable Firm Name"/></div>
-<div class="field"><label>Pisai Firm / फर्म</label><input id="pisaiFirm" placeholder="Pisai Firm Name"/></div><div class="field"><label>Endhan / Gas Firm / फर्म</label><input id="gasFirm" placeholder="Endhan / Gas Firm Name"/></div>
-<div class="field"><label>Headmaster / In-charge</label><input id="headmaster" placeholder="Name"/></div>
+<div class="field"><label>School Name</label><input id="schoolName" placeholder="School Name" /></div><div class="field"><label>UDISE Code</label><input id="udise" placeholder="UDISE Code" /></div>
+<div class="field"><label>Block</label><input id="block" placeholder="Block" /></div><div class="field"><label>District</label><input id="district" placeholder="District" /></div>
+<div class="field"><label>Month</label><input id="month" type="month" /></div><div class="field"><label>Bill Date</label><input id="billDate" type="date" /></div>
+<div class="field"><label>Kirana Firm / फर्म</label><input id="kiranaFirm" placeholder="Kirana Firm Name" /></div><div class="field"><label>Fruit &amp; Vegetable Firm / फर्म</label><input id="fruitFirm" placeholder="Fruit &amp; Vegetable Firm Name"/></div>
+<div class="field"><label>Pisai Firm / फर्म</label><input id="pisaiFirm" placeholder="Pisai Firm Name" /></div><div class="field"><label>Endhan / Gas Firm / फर्म</label><input id="gasFirm" placeholder="Endhan / Gas Firm Name" /></div>
+<div class="field"><label>Headmaster / In-charge</label><input id="headmaster" placeholder="Name" /></div>
 </div></div>
 <div class="card">
 <div class="section-title"><h2>1. 👥 Beneficiary Details</h2></div>
 <div class="grid2">
-<div class="field"><label>Primary Beneficiary Students</label><input id="primary" min="0" oninput="calculate()" type="number" value="368"/></div>
-<div class="field"><label>Upper Primary Beneficiary Students</label><input id="upper" min="0" oninput="calculate()" type="number" value="0"/></div>
-<div class="field"><label>कक्षा 1–5 Fruit Beneficiary Students</label><input id="fruitDays" min="0" oninput="calculate()" type="number" value="72"/></div>
-<div class="field"><label>कक्षा 1–5 Wheat for Pisai (kg)</label><input id="wheat" min="0" oninput="calculate()" step="0.01" type="number" value="21.6"/></div>
-<div class="field"><label>कक्षा 6–8 Fruit Beneficiary Students</label><input id="fruitDaysUpper" min="0" oninput="calculate()" type="number" value="0"/></div>
-<div class="field"><label>कक्षा 6–8 Wheat for Pisai (kg)</label><input id="wheatUpper" min="0" oninput="calculate()" step="0.01" type="number" value="0"/></div>
-</div><div class="muted">Beneficiary data बदलते ही quantity अपने-आप update होगी।</div></div>
+<div class="field"><label>Primary Beneficiary Students / माह में कुल लाभान्वित बच्चे</label><input id="primary" min="0" oninput="calculate()" placeholder="यहाँ कक्षा 1–5 के कुल लाभान्वित बच्चे भरें" type="number"/></div>
+<div class="field"><label>School Working Days / माह में कुल विद्यालय कार्य दिवस</label><input id="workingDays" min="0" max="31" oninput="calculate()" placeholder="यहाँ महीने के कुल कार्य दिवस लिखें (जैसे 26)" type="number"/></div>
+<div class="field"><label>Upper Primary Beneficiary Students / माह में कुल लाभान्वित बच्चे</label><input id="upper" min="0" oninput="calculate()" placeholder="यहाँ कक्षा 6–8 के कुल लाभान्वित बच्चे भरें" type="number"/></div>
+<div class="field"><label>कक्षा 1–5 Fruit Beneficiary Students / माह में कुल फल लाभान्वित बच्चे</label><input id="fruitDays" min="0" oninput="calculate()" placeholder="यहाँ कक्षा 1–5 के फल लाभान्वित बच्चे भरें" type="number"/></div>
+<div class="field"><label>कक्षा 1–5 Wheat for Pisai (kg) / गेहूँ पिसाई मात्रा</label><input id="wheat" min="0" oninput="calculate()" placeholder="यहाँ कक्षा 1–5 का गेहूँ (kg) भरें" step="0.01" type="number"/></div>
+<div class="field"><label>कक्षा 6–8 Fruit Beneficiary Students / माह में कुल फल लाभान्वित बच्चे</label><input id="fruitDaysUpper" min="0" oninput="calculate()" placeholder="यहाँ कक्षा 6–8 के फल लाभान्वित बच्चे भरें" type="number"/></div>
+<div class="field"><label>कक्षा 6–8 Wheat for Pisai (kg) / गेहूँ पिसाई मात्रा</label><input id="wheatUpper" min="0" oninput="calculate()" placeholder="यहाँ कक्षा 6–8 का गेहूँ (kg) भरें" step="0.01" type="number"/></div>
+</div><div class="muted">हर बॉक्स में दिए गए निर्देश के अनुसार संख्या भरें। संख्या लिखते ही निर्देश अपने-आप गायब हो जाएगा और गणना अपडेट हो जाएगी। सभी जानकारी भरने के बाद चारों बिल जाँच लें।</div></div>
 <div class="card">
 <div class="section-title"><h2>2. ⚙️ Bill Rate Settings</h2><button class="btn secondary" onclick="toggle('rates')">Edit Bill Rates</button></div>
 <div class="grid2" id="rates" style="display:none;margin-top:10px">
 <div class="field"><label>Primary Material ₹ / student-day</label><input id="primaryRate" oninput="calculate()" step="0.01" type="number" value="6.78"/></div>
 <div class="field"><label>Upper Primary Material ₹ / student-day</label><input id="upperRate" oninput="calculate()" step="0.01" type="number" value="10.17"/></div>
-<div class="field"><label>Dal ₹ / kg</label><input id="dalRate" oninput="calculate()" type="number" value="100"/></div><div class="field"><label>Sabji ₹ / kg</label><input id="sabjiRate" oninput="calculate()" type="number" value="30"/></div>
-<div class="field"><label>Oil ₹ / kg</label><input id="oilRate" oninput="calculate()" type="number" value="140"/></div><div class="field"><label>Haldi ₹ / kg</label><input id="haldiRate" oninput="calculate()" type="number" value="200"/></div>
-<div class="field"><label>Mirch ₹ / kg</label><input id="mirchRate" oninput="calculate()" type="number" value="200"/></div><div class="field"><label>Dhaniya ₹ / kg</label><input id="dhaniyaRate" oninput="calculate()" type="number" value="250"/></div>
+<div class="field"><label>Dal ₹ / kg</label><input id="dalRate" oninput="calculate()" type="number" value="120"/></div><div class="field"><label>Sabji ₹ / kg</label><input id="sabjiRate" oninput="calculate()" type="number" value="30"/></div>
+<div class="field"><label>Oil ₹ / kg</label><input id="oilRate" oninput="calculate()" type="number" value="160"/></div><div class="field"><label>Haldi ₹ / kg</label><input id="haldiRate" oninput="calculate()" type="number" value="200"/></div>
+<div class="field"><label>Mirch ₹ / kg</label><input id="mirchRate" oninput="calculate()" type="number" value="350"/></div><div class="field"><label>Dhaniya ₹ / kg</label><input id="dhaniyaRate" oninput="calculate()" type="number" value="200"/></div>
 <div class="field"><label>Namak ₹ / kg</label><input id="namakRate" oninput="calculate()" type="number" value="20"/></div><div class="field"><label>Jeera ₹ / kg</label><input id="jeeraRate" oninput="calculate()" type="number" value="200"/></div>
 <div class="field"><label>Lahsun ₹ / kg</label><input id="lahsunRate" oninput="calculate()" type="number" value="100"/></div><div class="field"><label>Fruit ₹ / kg</label><input id="fruitRate" oninput="calculate()" type="number" value="35"/></div>
 <div class="field"><label>Gas Cylinder ₹</label><input id="gasRate" oninput="calculate()" type="number" value="950"/></div><div class="field"><label>Gas Student-Days / Cylinder</label><input id="gasDays" oninput="calculate()" type="number" value="1200"/></div>
@@ -491,14 +492,15 @@ body{background:linear-gradient(180deg,#f0edff 0%,#f7f8ff 52%,#eeebff 100%)}
 <div class="card">
 <div class="section-title"><h2>3. 📊 Share &amp; Norm Settings</h2><button class="btn secondary" onclick="toggle('norms')">View / Edit Norms &amp; Shares</button></div>
 <div id="norms" style="margin-top:10px">
-<div class="notice">Bill का कुल budget beneficiary के अनुसार तय रहेगा। Rate बदलने पर उसी item की quantity बदलेगी, ताकि संबंधित bill का total और overall budget allocation बना रहे।</div>
+<div class="notice">मात्रा लाभार्थी, विद्यालय कार्य दिवस और मेन्यू के अनुसार निकलेगी: दाल 4 दिन/सप्ताह, सब्जी 6 दिन/सप्ताह, तेल प्रतिदिन। दाल 4 दिन/सप्ताह, सब्जी 6 दिन/सप्ताह और तेल प्रतिदिन के अनुसार editable norms लागू हैं। नमक और लहसुन के परीक्षण norms घटाए गए हैं; रसोई की वास्तविक खपत से सत्यापित करें। बजट परीक्षण में फल और गेहूँ पिसाई की मात्रा निश्चित इनपुट से निकलेगी; अन्य मदों की अनुमानित मात्रा बजट के अनुसार समायोजित हो सकती है। प्रदर्शित मात्रा अधिकतम 2 दशमलव तक रहती है और हर मद की राशि उसी मात्रा × दर से निकलती है। यह वास्तविक खरीद बिल नहीं है।</div>
 <div class="grid2" style="margin-top:10px">
 <div class="field"><label>Dal norm — Primary kg/day</label><input id="dalNormP" oninput="calculate()" value=".0200"/></div><div class="field"><label>Dal norm — Upper</label><input id="dalNormU" oninput="calculate()" value=".0300"/></div>
-<div class="field"><label>Sabji norm — Primary kg/day</label><input id="sabjiNormP" oninput="calculate()" value=".0450"/></div><div class="field"><label>Sabji norm — Upper</label><input id="sabjiNormU" oninput="calculate()" value=".0700"/></div>
-<div class="field"><label>Oil norm</label><input id="oilNormP" oninput="calculate()" value=".0050"/></div><div class="field"><label>Haldi norm</label><input id="haldiNormP" oninput="calculate()" value=".00075"/></div>
+<div class="field"><label>Sabji norm — Primary kg/day</label><input id="sabjiNormP" oninput="calculate()" value=".0500"/></div><div class="field"><label>Sabji norm — Upper (kg/day)</label><input id="sabjiNormU" oninput="calculate()" value=".0750"/></div>
+<div class="field"><label>Oil norm — Primary (kg/day)</label><input id="oilNormP" oninput="calculate()" value=".0050"/></div><div class="field"><label>Oil norm — Upper (kg/day)</label><input id="oilNormU" oninput="calculate()" value=".0075"/></div><div class="field"><label>Haldi norm</label><input id="haldiNormP" oninput="calculate()" value=".00075"/></div>
 <div class="field"><label>Mirch norm</label><input id="mirchNormP" oninput="calculate()" value=".00075"/></div><div class="field"><label>Dhaniya norm</label><input id="dhaniyaNormP" oninput="calculate()" value=".00075"/></div>
-<div class="field"><label>Namak norm</label><input id="namakNormP" oninput="calculate()" value=".0020"/></div><div class="field"><label>Jeera norm</label><input id="jeeraNormP" oninput="calculate()" value=".0004"/></div>
-<div class="field"><label>Lahsun norm</label><input id="lahsunNormP" oninput="calculate()" value=".00125"/></div><div class="field"><label>Fruit norm kg / beneficiary-day</label><input id="fruitNorm" oninput="calculate()" value=".125"/></div>
+<div class="field"><label>Namak norm</label><input id="namakNormP" oninput="calculate()" value=".0012"/></div><div class="field"><label>Jeera norm</label><input id="jeeraNormP" oninput="calculate()" value=".00025"/></div>
+<div class="field"><label>Lahsun norm</label><input id="lahsunNormP" oninput="calculate()" value=".0008"/></div><div class="field"><label>Fruit norm kg / beneficiary-day</label><input id="fruitNorm" oninput="calculate()" value=".125"/></div>
+<div class="muted" style="margin-top:8px">फल की मात्रा केवल फल लाभार्थी बच्चों × फल मानक से निकलेगी। बजट परीक्षण में शेष राशि का वितरण समायोज्य सामग्री की अनुमानित मात्रा में होता है; यह वास्तविक खरीद का प्रमाण नहीं है। वास्तविक बिल में खरीदी गई मात्रा ही दर्ज करें।</div>
 </div>
 </div></div>
 <div class="card">
@@ -507,8 +509,8 @@ body{background:linear-gradient(180deg,#f0edff 0%,#f7f8ff 52%,#eeebff 100%)}
 </div>
 <div class="card">
 <h2 style="margin:0 0 10px;font-size:18px">5. 💰 Grand Total</h2>
-<div class="grand"><small>FINAL GRAND TOTAL</small><strong id="grandTotal">₹2,495</strong><span style="color:#5a9f39;font-weight:800">🟢 BILL READY</span></div>
-<div class="muted" style="margin-top:8px">Grand Total beneficiary के अनुसार वास्तविक allocation पर रहेगा और rounded figure में दिखेगा। Rate बदलने पर quantity उसी के अनुसार बदलेगी; bill total अपनी निर्धारित allocation के अनुसार रहेगा।</div>
+<div class="grand"><small>ESTIMATED GRAND TOTAL</small><strong id="grandTotal">₹2,495</strong><span style="color:#b45309;font-weight:800">🟠 TEST ESTIMATE ONLY</span></div>
+<div class="muted" style="margin-top:8px">Grand Total चारों बिलों में प्रदर्शित मात्रा × दर का वास्तविक जोड़ है। 2 दशमलव मात्रा सीमा के कारण बजट लक्ष्य से थोड़ा अंतर संभव है; ये बजट-आधारित अनुमानित मात्राएँ हैं।</div>
 <div class="actions no-print"><button class="btn" onclick="calculate()">🔄 Recalculate Bill</button><button class="btn secondary" onclick="printBills('primary')">🖨️ Primary All Bill Print</button><button class="btn secondary" onclick="printBills('upper')">🖨️ Upper Primary All Bill Print</button><button class="btn danger" onclick="resetMDM()">↻ Reset</button></div>
 </div>
 </section>
@@ -553,105 +555,134 @@ function show(id,btn){
  window.scrollTo({top:0,behavior:'smooth'});
 }
 function toggle(id){$(id).style.display=$(id).style.display==='block'?'none':'block'}
-const n=id=>parseFloat($(id)?.value)||0, money=x=>'₹'+Math.round(x).toLocaleString('en-IN');
-const baseAlloc={kirana:1327,fruit:812,pisai:65,gas:291}; const baseTotal=2495.04;
+const n=id=>parseFloat($(id)?.value)||0, money=x=>'₹'+Math.round(x).toLocaleString('en-IN'), moneyExact=x=>'₹'+(Number(x)||0).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+
 function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
 function item(name,qty,unit,rate,amount){return {name,qty,unit,rate,amount}}
 function calculate(){
- const p=n('primary'),u=n('upper'),f=n('fruitDays'),w=n('wheat'),wu=n('wheatUpper');
+ const p=n('primary'),u=n('upper'),f=n('fruitDays'),fu=n('fruitDaysUpper'),w=n('wheat'),wu=n('wheatUpper');
+ const days=Math.max(0,n('workingDays'));
+ const dalDays=days*4/6;
  const pr=n('primaryRate'),ur=n('upperRate');
- const totalBudget=(p*pr)+(u*ur);
- const scale=baseTotal?totalBudget/baseTotal:0;
- const targets={kirana:baseAlloc.kirana*scale,fruit:baseAlloc.fruit*scale,pisai:baseAlloc.pisai*scale,gas:baseAlloc.gas*scale};
+ const budgets={primary:Math.round(p*pr),upper:Math.round(u*ur)};
  const rates={dal:n('dalRate'),sabji:n('sabjiRate'),oil:n('oilRate'),haldi:n('haldiRate'),mirch:n('mirchRate'),dhaniya:n('dhaniyaRate'),namak:n('namakRate'),jeera:n('jeeraRate'),lahsun:n('lahsunRate'),fruit:n('fruitRate'),gas:n('gasRate'),pisai:n('pisaiRate')};
- const defaults={dal:100,sabji:30,oil:140,haldi:200,mirch:200,dhaniya:250,namak:20,jeera:200,lahsun:100,fruit:35,gas:950,pisai:3};
- const changed=new Set(Object.keys(rates).filter(k=>Math.abs(rates[k]-defaults[k])>1e-9));
- const pQty=n('dalNormP')*p+n('dalNormU')*u;
- const common=(id)=>n(id)*(p+u);
- const rows={
-  kirana:[
-   {name:'दाल',qty:pQty,key:'dal',unit:'kg',rate:rates.dal},
-   {name:'तेल',qty:common('oilNormP'),key:'oil',unit:'kg',rate:rates.oil},
-   {name:'हल्दी',qty:common('haldiNormP'),key:'haldi',unit:'kg',rate:rates.haldi},
-   {name:'मिर्च',qty:common('mirchNormP'),key:'mirch',unit:'kg',rate:rates.mirch},
-   {name:'धनिया',qty:common('dhaniyaNormP'),key:'dhaniya',unit:'kg',rate:rates.dhaniya},
-   {name:'नमक',qty:common('namakNormP'),key:'namak',unit:'kg',rate:rates.namak},
-   {name:'जीरा',qty:common('jeeraNormP'),key:'jeera',unit:'kg',rate:rates.jeera},
-   {name:'लहसुन',qty:common('lahsunNormP'),key:'lahsun',unit:'kg',rate:rates.lahsun}
-  ],
-  fruit:[
-   {name:'सब्जी',qty:n('sabjiNormP')*p+n('sabjiNormU')*u,key:'sabji',unit:'kg',rate:rates.sabji},
-   {name:'फल',qty:f*n('fruitNorm'),key:'fruit',unit:'kg',rate:rates.fruit}
-  ],
-  pisai:[{name:'गेहूँ की पिसाई',qty:w,key:'pisai',unit:'kg',rate:rates.pisai}],
-  gas:[{name:'Endhan / Gas',qty:(p+u)/(n('gasDays')||1),key:'gas',unit:'cylinder',rate:rates.gas}]
- };
- Object.values(rows).flat().forEach(x=>x.amount=x.qty*x.rate);
- // On the default rates, quietly balance the Kirana bill to its approved share without showing any adjustment line.
- if(changed.size===0){
-   const kRaw=rows.kirana.reduce((s,x)=>s+x.amount,0);
-   const kDiff=targets.kirana-kRaw;
-   const a=rows.kirana.find(x=>x.key==='mirch'), b=rows.kirana.find(x=>x.key==='dhaniya');
-   if(a && b){a.amount+=kDiff/2;b.amount+=kDiff/2;a.qty=a.amount/a.rate;b.qty=b.amount/b.rate;}
- }
- let current=Object.values(rows).flat().reduce((s,x)=>s+x.amount,0);
- let diff=totalBudget-current;
- // Rate changes affect the changed item's price. Their quantity stays tied to the user's entered norm/input.
- // The balancing amount is absorbed by suitable unchanged Fruit/Vegetable or Gas quantities first.
- const preferred=[];
- if(!changed.has('sabji')) preferred.push(rows.fruit[0]);
- if(!changed.has('fruit')) preferred.push(rows.fruit[1]);
- if(!changed.has('gas')) preferred.push(rows.gas[0]);
- const adjustPool=preferred.filter(Boolean);
- let pool=adjustPool.reduce((s,x)=>s+Math.abs(x.amount),0);
- if(Math.abs(diff)>0.000001 && pool>0){
-   adjustPool.forEach(x=>{const share=x.amount/pool;const delta=diff*share;x.amount+=delta;x.qty=x.amount/x.rate;});
-   diff=0;
- }
- // If Fruit/Gas are the changed rates too, use unchanged Kirana materials for the balancing amount.
- if(Math.abs(diff)>0.000001){
-   const kPool=rows.kirana.filter(x=>!changed.has(x.key));
-   const kSum=kPool.reduce((s,x)=>s+x.amount,0);
-   if(kSum>0){kPool.forEach(x=>{const share=x.amount/kSum;const delta=diff*share;x.amount+=delta;x.qty=x.amount/x.rate;});diff=0;}
- }
- // Last-resort tiny rounding correction: never alter Wheat/Pisai quantity automatically.
- if(Math.abs(diff)>0.000001){
-   const x=rows.kirana.find(x=>!changed.has(x.key)) || rows.gas[0];
-   x.amount+=diff;x.qty=x.amount/x.rate;
- }
+ const gasDaysPerCylinder=Math.max(1,n('gasDays')||1200);
+ const spiceNorms={haldi:n('haldiNormP'),mirch:n('mirchNormP'),dhaniya:n('dhaniyaNormP'),namak:n('namakNormP'),jeera:n('jeeraNormP'),lahsun:n('lahsunNormP')};
  const forms=[
-  ['FORM 1 • KIRANA / सामग्री BILL','kiranaFirm',rows.kirana,'Kirana Total'],
-  ['FORM 2 • FRUIT + VEGETABLE BILL','fruitFirm',rows.fruit,'Fruit + Vegetable Total'],
-  ['FORM 3 • PISAI BILL','pisaiFirm',rows.pisai,'Pisai Total'],
-  ['FORM 4 • ENDHAN / GAS BILL','gasFirm',rows.gas,'Endhan / Gas Total']
+  ['FORM 1 • KIRANA / सामग्री BILL','kiranaFirm','kirana','Kirana Total'],
+  ['FORM 2 • FRUIT + VEGETABLE BILL','fruitFirm','fruit','Fruit + Vegetable Total'],
+  ['FORM 3 • PISAI BILL','pisaiFirm','pisai','Pisai Total'],
+  ['FORM 4 • ENDHAN / GAS BILL','gasFirm','gas','Endhan / Gas Total']
  ];
- // Display and print are split by school stage using the same calculated totals.
- // The existing bill calculation above is intentionally unchanged.
- const pShare=totalBudget>0?(p*pr)/totalBudget:0;
- const uShare=totalBudget>0?(u*ur)/totalBudget:0;
- function makeLevel(level,share,tag){
-   const html=forms.map(([title,firm,arr,totalLabel],formIndex)=>{
-     const split=arr.map(x=>{
-       // Pisai quantity is taken directly from each level's entered wheat quantity.
-       if(formIndex===2 && x.key==='pisai'){
-         const qty=tag==='primary'?w:wu;
-         return {...x,qty,amount:qty*x.rate};
-       }
-       return {...x,qty:x.qty*share,amount:x.amount*share};
-     });
-     const tot=split.reduce((a,x)=>a+x.amount,0);
-     return `<div class="bill-form form-tone-${formIndex+1}"><div class="bill-head"><div><h3>${title}</h3><div class="muted">Firm: ${esc($(firm).value||'—')}</div></div></div><table><thead><tr><th>क्र.</th><th>सामग्री</th><th>मात्रा (इकाई)</th><th>दर ₹</th><th>राशि ₹</th></tr></thead><tbody>${split.map((x,i)=>`<tr><td>${i+1}</td><td>${x.name}</td><td>${(Math.round(x.qty*100)/100).toFixed(2)} ${x.unit}</td><td>${money(x.rate)}</td><td>${money(x.amount)}</td></tr>`).join('')}</tbody></table><div class="bill-total-line"><span>${totalLabel}</span><strong>${money(tot)}</strong></div><div class="bill-actions no-print"><button class="btn secondary" type="button" onclick="printSingleBill('${tag}',${formIndex})">🖨️ Print</button></div></div>`;
-   }).join('');
-   const total=totalBudget*share;
-   return `<section class="level-bill" data-level="${tag}"><div class="level-heading"><h3>${level}</h3><strong>${money(total)}</strong></div>${html}<div class="level-grand">${level} Grand Total: ${money(total)}</div></section>`;
- }
- $('bills').innerHTML=makeLevel('Primary (कक्षा 1–5)',pShare,'primary')+makeLevel('Upper Primary (कक्षा 6–8)',uShare,'upper');
- $('grandTotal').textContent=money(totalBudget);
+ const makeRows=(count,tag)=>{
+  const oilNorm=tag==='primary'?n('oilNormP'):n('oilNormU');
+  const dalNorm=tag==='primary'?n('dalNormP'):n('dalNormU');
+  const vegNorm=tag==='primary'?n('sabjiNormP'):n('sabjiNormU');
+  const spiceQty=norm=>norm*count*days;
+  return {
+   kirana:[
+    {name:'दाल',qty:dalNorm*count*dalDays,key:'dal',unit:'kg',rate:rates.dal},
+    {name:'तेल',qty:oilNorm*count*days,key:'oil',unit:'kg',rate:rates.oil},
+    {name:'हल्दी',qty:spiceQty(spiceNorms.haldi),key:'haldi',unit:'kg',rate:rates.haldi},
+    {name:'मिर्च',qty:spiceQty(spiceNorms.mirch),key:'mirch',unit:'kg',rate:rates.mirch},
+    {name:'धनिया',qty:spiceQty(spiceNorms.dhaniya),key:'dhaniya',unit:'kg',rate:rates.dhaniya},
+    {name:'नमक',qty:spiceQty(spiceNorms.namak),key:'namak',unit:'kg',rate:rates.namak},
+    {name:'जीरा',qty:spiceQty(spiceNorms.jeera),key:'jeera',unit:'kg',rate:rates.jeera},
+    {name:'लहसुन',qty:spiceQty(spiceNorms.lahsun),key:'lahsun',unit:'kg',rate:rates.lahsun}
+   ],
+   fruit:[
+    {name:'सब्जी',qty:vegNorm*count*days,key:'sabji',unit:'kg',rate:rates.sabji},
+    {name:'फल',qty:(tag==='primary'?f:fu)*n('fruitNorm'),key:'fruit',unit:'kg',rate:rates.fruit}
+   ],
+   pisai:[{name:'गेहूँ की पिसाई',qty:tag==='primary'?w:wu,key:'pisai',unit:'kg',rate:rates.pisai}],
+   gas:[{name:'Endhan / Gas',qty:(count*days)/gasDaysPerCylinder,key:'gas',unit:'cylinder',rate:rates.gas}]
+  };
+ };
+ const allocateLevel=(level)=>{
+  const rows=level.rows;
+  const refs=forms.flatMap((fm,formIndex)=>rows[fm[2]].map((x,itemIndex)=>({formIndex,itemIndex,x,fixed:x.key==='fruit'||x.key==='pisai'})));
+  // Fixed quantities: fruit beneficiaries and wheat milling remain exactly as entered.
+  refs.filter(r=>r.fixed).forEach(r=>{r.x.qty=Math.round((Number(r.x.qty)||0)*100)/100;r.x.amount=Math.round(r.x.qty*(Number(r.x.rate)||0));});
+  const fixedTotal=refs.filter(r=>r.fixed).reduce((s,r)=>s+r.x.amount,0);
+  let remaining=Math.max(0,level.budget-fixedTotal);
+  const adjustable=refs.filter(r=>!r.fixed && Number(r.x.rate)>0);
+  const rawTotal=adjustable.reduce((s,r)=>s+Math.max(0,(Number(r.x.qty)||0)*(Number(r.x.rate)||0)),0);
+  // Allocate whole rupees by the original norm-based cost shares (largest remainder method).
+  let assigned=0;
+  adjustable.forEach(r=>{
+   const exact=rawTotal>0?remaining*Math.max(0,r.x.qty*r.x.rate)/rawTotal:remaining/Math.max(1,adjustable.length);
+   r.target=Math.floor(exact);r.fraction=exact-r.target;assigned+=r.target;
+  });
+  let pennies=remaining-assigned;
+  [...adjustable].sort((a,b)=>b.fraction-a.fraction).forEach((r,i)=>{if(i<pennies)r.target+=1;});
+  adjustable.forEach(r=>{r.x.qty=Math.max(0,Math.round((r.target/r.x.rate)*100)/100);r.x.amount=Math.round(r.x.qty*r.x.rate);});
+  // Reconcile rounding differences by moving quantities in 0.01 kg steps on suitable flexible lines.
+  // Each displayed line amount is always recalculated from its displayed quantity and rate.
+  let actual=fixedTotal+adjustable.reduce((s,r)=>s+r.x.amount,0),diff=level.budget-actual,guard=0;
+  while(diff!==0 && guard++<30000){
+   let best=null,bestGap=Math.abs(diff);
+   for(const r of adjustable){
+    const q=r.x.qty,rate=Number(r.x.rate)||0;if(rate<=0)continue;
+    const nextQ=Math.max(0,Math.round((q+(diff>0?.01:-.01))*100)/100);
+    if(nextQ===q)continue;
+    const nextAmount=Math.round(nextQ*rate),delta=nextAmount-r.x.amount;
+    if(delta===0 || Math.sign(delta)!==Math.sign(diff))continue;
+    const gap=Math.abs(diff-delta);
+    if(gap<bestGap){best={r,nextQ,nextAmount,delta};bestGap=gap;if(gap===0)break;}
+   }
+   if(!best)break;
+   best.r.x.qty=best.nextQ;best.r.x.amount=best.nextAmount;diff-=best.delta;
+  }
+  // Resolve any small residual exactly by finding a combination of 0.01 quantity steps
+  // across the flexible items (rather than hiding a balance in a bill total).
+  if(diff!==0 && Math.abs(diff)<=250){
+   let states=new Map([[0,{cost:0,choices:[]}]]);
+   for(const r of adjustable){
+    const next=new Map();const baseQ=r.x.qty,baseAmount=r.x.amount,rate=Number(r.x.rate)||0;
+    for(const [sum,state] of states){
+     for(let step=-200;step<=200;step++){
+      const q=Math.round((baseQ+step/100)*100)/100;if(q<0)continue;
+      const delta=Math.round(q*rate)-baseAmount,newSum=sum+delta;
+      if(Math.abs(newSum)>250)continue;
+      const cost=state.cost+Math.abs(step);
+      const prev=next.get(newSum);
+      if(!prev||cost<prev.cost)next.set(newSum,{cost,choices:[...state.choices,{r,q,amount:Math.round(q*rate)}]});
+     }
+    }
+    states=next;
+   }
+   const solution=states.get(diff);
+   if(solution){solution.choices.forEach(c=>{c.r.x.qty=c.q;c.r.x.amount=c.amount;});diff=0;}
+  }
+  // If no exact 0.01-step combination exists, keep the mathematically correct line totals;
+  // the displayed grand total is the sum of the bills, never a separately forced figure.
+  return refs;
+ };
+ const levels=[
+  {tag:'primary',title:'Primary (कक्षा 1–5)',count:p,budget:budgets.primary,rows:makeRows(p,'primary')},
+  {tag:'upper',title:'Upper Primary (कक्षा 6–8)',count:u,budget:budgets.upper,rows:makeRows(u,'upper')}
+ ];
+ let allTotal=0;
+ const sections=levels.map(level=>{
+  const refs=allocateLevel(level);
+  const formHtml=forms.map((fm,index)=>{
+   const [title,firm,key,totalLabel]=fm;
+   const items=level.rows[key];
+   const formTotal=items.reduce((s,x)=>s+(Number(x.amount)||0),0);
+   const itemRows=items.map((x,i)=>{const shownQty=Math.round((Number(x.qty)||0)*100)/100;const shownAmount=Math.round(shownQty*(Number(x.rate)||0));x.amount=shownAmount;return `<tr><td>${i+1}</td><td>${x.name}</td><td>${shownQty.toFixed(2).replace(/\.0+$|(?<=\.[0-9])0$/,'')} ${x.unit}</td><td>${money(x.rate)}</td><td>${money(shownAmount)}</td></tr>`;}).join('');
+   return `<div class="bill-form form-tone-${index+1}"><div class="bill-head"><div><h3>${title}</h3><div class="muted">Firm: ${esc($(firm).value||'—')}</div></div></div><table><thead><tr><th>क्र.</th><th>सामग्री</th><th>मात्रा (इकाई)</th><th>दर ₹</th><th>राशि ₹</th></tr></thead><tbody>${itemRows}</tbody></table><div class="bill-total-line"><span>${totalLabel}</span><strong>${money(formTotal)}</strong></div><div class="bill-actions no-print"><button class="btn secondary" type="button" onclick="printSingleBill('${level.tag}',${index})">🖨️ Print</button></div></div>`;
+  }).join('');
+  const levelTotal=forms.reduce((s,fm)=>s+level.rows[fm[2]].reduce((t,x)=>t+Math.round((Math.round((Number(x.qty)||0)*100)/100)*(Number(x.rate)||0)),0),0);
+  allTotal+=levelTotal;
+  const difference=level.budget-levelTotal;
+  return `<section class="level-bill" data-level="${level.tag}"><div class="level-heading"><h3>${level.title}</h3><strong>${money(levelTotal)}</strong></div><div class="muted" style="margin:4px 0 10px">कार्य दिवस: ${days} | दाल के अनुमानित दिन: ${dalDays.toFixed(2)} | सब्जी के दिन: ${days} | बजट लक्ष्य: ${money(level.budget)} | बिल योग: ${money(levelTotal)}${difference!==0?' | अंतर: '+money(difference):''}</div>${formHtml}<div class="level-grand">${level.title} Grand Total: ${money(levelTotal)}</div></section>`;
+ }).join('');
+ $('bills').innerHTML=sections;
+ $('grandTotal').textContent=money(allTotal);
  saveState();
 }
-
 function saveState(){try{const ids=['schoolName','udise','block','district','month','billDate','kiranaFirm','fruitFirm','pisaiFirm','gasFirm','headmaster'];let o={};ids.forEach(id=>o[id]=$(id).value);localStorage.setItem('shalamanch_details',JSON.stringify(o))}catch(e){}}
-function loadState(){try{let o=JSON.parse(localStorage.getItem('shalamanch_details')||'{}');Object.entries(o).forEach(([id,v])=>{if($(id))$(id).value=v})}catch(e){}}
+function loadState(){try{let o=JSON.parse(localStorage.getItem('shalamanch_details')||'{}');Object.entries(o).forEach(([id,v])=>{if($(id))$(id).value=v})}catch(e){} $('workingDays').value='';}
 function resetMDM(){if(!confirm('MDM details reset करें?'))return;localStorage.removeItem('shalamanch_details');location.reload()}
 function saveAndCloseRates(){calculate();$('rates').style.display='none';}
 function amountInHindiWords(value){
@@ -677,7 +708,7 @@ function printSingleBill(level,index){
  const bill=form.cloneNode(true);bill.querySelector('.bill-actions')?.remove();
  w.document.write(`<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ShalaManch_Individual_MDM_Bill</title><style>
 *{box-sizing:border-box}body{font-family:Arial,'Noto Sans Devanagari',sans-serif;color:#172033;margin:0;padding:12mm;font-size:12px}h1{text-align:center;font-size:21px;margin:0 0 3px;color:#172554}.sub{text-align:center;font-size:11px;color:#475467;line-height:1.5;margin-bottom:12px}.billmeta{display:flex;justify-content:space-between;gap:12px;border:1px solid #9ca3af;padding:8px;margin:10px 0;font-size:12px}.billmeta div{flex:1}.bill-form{border:1px solid #9ca3af;padding:9px;margin:8px 0}.bill-head{padding:8px;margin-bottom:7px}.bill-head h3{font-size:15px;margin:0 0 4px}.muted{font-size:11px;color:#475467}table{width:100%;border-collapse:collapse;font-size:12px;margin-top:5px}th,td{border:1px solid #9ca3af;padding:7px 6px;text-align:center}th{background:#edf1f7;font-weight:800}.bill-total-line{display:flex;justify-content:space-between;background:#f1f5f9;border:1px solid #9ca3af;border-top:2px solid #64748b;margin-top:8px;padding:9px;font-size:14px;font-weight:800}.bill-total-line strong{font-size:16px}.words{border:1px solid #9ca3af;padding:9px;margin-top:8px;font-size:12px}.signatures{display:flex;justify-content:space-between;gap:30px;margin-top:65px}.sig{width:42%;border-top:1px solid #333;text-align:center;padding-top:7px;font-size:12px}.foot{text-align:center;margin-top:18px;font-size:10px;color:#667085}@page{size:A4 portrait;margin:8mm}@media print{body{padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-</style></head><body><h1>${esc(details.school||'विद्यालय')}</h1><div class="sub">MDM सामग्री बिल<br>UDISE: ${esc(details.udise||'—')} | Block: ${esc(details.block||'—')} | District: ${esc(details.district||'—')}<br>Month: ${esc(details.month||'—')} | Bill Date: ${esc(details.date||'—')}</div><div class="billmeta"><div><b>फर्म:</b> ${esc(firm.replace(/^Firm:\s*/i,''))}</div><div style="text-align:right"><b>बिल नंबर:</b> __________<br><b>दिनांक:</b> ${esc(details.date||'—')}</div></div><h2 style="font-size:16px;margin:8px 0">${esc(title)}</h2>${bill.outerHTML}<div class="words"><b>कुल राशि शब्दों में:</b> ${amountInHindiWords(totalValue)}</div><div class="signatures"><div class="sig">फर्म प्रतिनिधि के हस्ताक्षर</div><div class="sig">प्रधानाध्यापक / प्रभारी के हस्ताक्षर</div></div><div class="foot">ShalaManch MDM Bill Generator</div><script>window.onload=()=>setTimeout(()=>window.print(),300)<\/script></body></html>`);
+</style></head><body><h1>${esc(details.school||'विद्यालय')}</h1><div style="text-align:center;border:2px solid #b45309;color:#92400e;padding:5px;margin:4px 0;font-weight:800">अनुमानित बजट परीक्षण — वास्तविक खरीद बिल नहीं</div><div class="sub">MDM सामग्री बिल<br>UDISE: ${esc(details.udise||'—')} | Block: ${esc(details.block||'—')} | District: ${esc(details.district||'—')}<br>Month: ${esc(details.month||'—')} | Bill Date: ${esc(details.date||'—')}</div><div class="billmeta"><div><b>फर्म:</b> ${esc(firm.replace(/^Firm:\s*/i,''))}</div><div style="text-align:right"><b>बिल नंबर:</b> __________<br><b>दिनांक:</b> ${esc(details.date||'—')}</div></div><h2 style="font-size:16px;margin:8px 0">${esc(title)}</h2>${bill.outerHTML}<div class="words"><b>कुल राशि शब्दों में:</b> ${amountInHindiWords(totalValue)}</div><div class="signatures"><div class="sig">फर्म प्रतिनिधि के हस्ताक्षर</div><div class="sig">प्रधानाध्यापक / प्रभारी के हस्ताक्षर</div></div><div class="foot">ShalaManch MDM Bill Generator</div><script>window.onload=()=>setTimeout(()=>window.print(),300)<\/script></body></html>`);
  w.document.close();
 }
 
@@ -854,7 +885,7 @@ table{width:100%;border-collapse:collapse;font-size:8px;margin-top:2px}th,td{bor
     font-size: 8px !important; padding: 5px 7px !important;
   }
 }
-</style></head><body><h1>${esc(details.school||'विद्यालय')}</h1><div class="meta">ShalaManch MDM Bill Generator<br>UDISE: ${esc(details.udise||'—')} | Block: ${esc(details.block||'—')} | District: ${esc(details.district||'—')}<br>Month: ${esc(details.month||'—')} | Bill Date: ${esc(details.date||'—')}</div><h2 style="text-align:center">${title}</h2>${selected.innerHTML}<div class="sign"><span>फर्म प्रतिनिधि हस्ताक्षर</span><span>प्रधानाध्यापक / प्रभारी</span></div><script>window.onload=()=>setTimeout(()=>window.print(),300)<\/script></body></html>`);
+</style></head><body><h1>${esc(details.school||'विद्यालय')}</h1><div style="text-align:center;border:2px solid #b45309;color:#92400e;padding:5px;margin:4px 0;font-weight:800">अनुमानित बजट परीक्षण — वास्तविक खरीद बिल नहीं</div><div class="meta">ShalaManch MDM Bill Generator<br>UDISE: ${esc(details.udise||'—')} | Block: ${esc(details.block||'—')} | District: ${esc(details.district||'—')}<br>Month: ${esc(details.month||'—')} | Bill Date: ${esc(details.date||'—')}</div><h2 style="text-align:center">${title}</h2>${selected.innerHTML}<div class="sign"><span>फर्म प्रतिनिधि हस्ताक्षर</span><span>प्रधानाध्यापक / प्रभारी</span></div><script>window.onload=()=>setTimeout(()=>window.print(),300)<\/script></body></html>`);
  w.document.close();
 }
 
